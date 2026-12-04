@@ -204,6 +204,7 @@ React development tools for build systems, linting, debugging, performance monit
 - [ESLint Plugin React](https://github.com/yannickcr/eslint-plugin-react) - React linting rules for ESLint.
 - [React Scan](https://github.com/aidenybai/react-scan) - Tool for detecting React performance issues.
 - [Why Did You Render](https://github.com/welldone-software/why-did-you-render) - Detects avoidable React re-renders.
+- [LogBrew React](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-react) - React error boundary, hooks, and React Router route spans for error monitoring and logs.
 
 ---
 
