@@ -252,6 +252,7 @@ Popular React components for selects, calendars, date pickers, QR codes, trees, 
 - [Tagify](https://github.com/yairEO/tagify) - Tags input component.
 - [Puck](https://github.com/measuredco/puck) - Visual editor for React.
 - [JSON Edit React](https://github.com/CarlosNZ/json-edit-react) - JSON object editor and viewer.
+- [AllRatesToday Widget](https://github.com/AllRates-Today/allratestoday-widget) - Currency converter and exchange rate card components, no API key needed.
 
 ---
 
