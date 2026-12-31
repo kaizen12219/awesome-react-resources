@@ -262,6 +262,7 @@ Tools for developing, testing, documenting, previewing, and sharing reusable Rea
 - [Storybook](https://github.com/storybookjs/storybook) - Frontend workshop for building UI components in isolation.
 - [React Cosmos](https://github.com/react-cosmos/react-cosmos) - Tool for creating reusable React components.
 - [Bit](https://github.com/teambit/bit) - Build system for composable software.
+- [Silt](https://silt.app) - Visual design tool for Mac that works on a running Next.js or Vite React app, using local coding agents to edit the source code.
 
 ---
 
