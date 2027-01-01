@@ -203,6 +203,7 @@ React development tools for build systems, linting, debugging, performance monit
 - [Reactotron](https://github.com/skellock/reactotron) - Desktop app for inspecting React and React Native apps.
 - [ESLint Plugin React](https://github.com/yannickcr/eslint-plugin-react) - React linting rules for ESLint.
 - [React Scan](https://github.com/aidenybai/react-scan) - Tool for detecting React performance issues.
+- [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Free local tool that turns a Next.js codebase into a user-flow canvas with screenshots and code-evidenced transitions.
 - [Why Did You Render](https://github.com/welldone-software/why-did-you-render) - Detects avoidable React re-renders.
 
 ---
